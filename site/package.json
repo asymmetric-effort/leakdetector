@@ -10,7 +10,7 @@
     "test": "npx playwright test"
   },
   "dependencies": {
-    "@asymmetric-effort/specifyjs": "^1.5.13"
+    "@asymmetric-effort/specifyjs": "^1.5.14"
   },
   "devDependencies": {
     "@playwright/test": "^1.66.1",
